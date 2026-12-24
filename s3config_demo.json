@@ -1,5 +1,5 @@
 {
-  "appUrl": "https://www.mobile01.com/index.php",
+  "appUrl": "https://www-dev.panpancat.click/",
   "dev_appUrl": "https://new-fatcat-dev.panpancat.click/",
   "dev_1.0": "https://www-dev.panpancat.click/",
   "test_url": "https://teddy-jvd.github.io/test-app/qa-native-android.html",
@@ -12,11 +12,5 @@
   "maintenance": {
     "enabled": false,
     "message": ""
-  },
-  "update": {
-    "versionCode": 3,
-    "minVersionCode": 3,
-    "apkUrl": "https://pub-1d1d4aa8d2d241379dc00999f608a360.r2.dev/demo-v3-forced.apk",
-    "sha256": "09f35bd84370e5ee0326421fb2d5a304e0439eb807d59c8a57aa8967c10d4e79"
   }
 }
