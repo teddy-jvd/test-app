@@ -1,5 +1,5 @@
 {
-  "appUrl": "https://www.google.com/?hl=zh_TW",
+  "appUrl": "https://jkforum.net/forum-141-1.html",
   "dev_appUrl": "https://new-fatcat-dev.panpancat.click/",
   "dev_1.0": "https://www-dev.panpancat.click/",
   "test_url": "https://teddy-jvd.github.io/test-app/qa-native-android.html",
@@ -12,5 +12,11 @@
   "maintenance": {
     "enabled": false,
     "message": ""
+  },
+  "update": {
+    "versionCode": 2,
+    "minVersionCode": 0,
+    "apkUrl": "https://pub-1d1d4aa8d2d241379dc00999f608a360.r2.dev/demo-v2-optional.apk",
+    "sha256": "79e7f4cc1e2fc4781b1f0e6ca2090f198d9e0d16da0f90f0b266374947d0a826"
   }
 }
